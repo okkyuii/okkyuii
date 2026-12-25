@@ -37,7 +37,9 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 
 ## Things I enjoy building
 
-**HTML · CSS · JavaScript · React · Creative interfaces · Photography**
+Creative web experiences, photography tools, and useful little apps that make everyday life a bit easier.
+
+Built with HTML, CSS, JavaScript and React.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/okkyuii/yui-hhh/main/branding/little-lion-energy.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
