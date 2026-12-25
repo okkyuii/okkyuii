@@ -2,7 +2,7 @@
 
 [English](README.md) · **日本語**
 
-<img src="branding/always-chasing-light-aligned-rounded.gif" width="780" alt="こんにちは、夢山田（ユイ）です。いつも光を追いかけて。">
+<img src="branding/profile-header-bilingual.gif" width="780" alt="こんにちは、夢山田（ユイ）です。いつも光を追いかけて。">
 
 **フォトグラファー・映像制作者 · 『鳴潮』が好き · 素敵な光を追いかけて**
 
@@ -25,7 +25,7 @@
 ## 注目のプロジェクト
 
 <div align="center">
-<a href="https://github.com/okkyuii/yui-hhh/blob/main/README.ja.md"><img src="branding/featured-rounded.gif" width="780" alt="yui.hhh — 光を追いかけて"></a>
+<a href="https://github.com/okkyuii/yui-hhh/blob/main/README.ja.md"><img src="branding/chasing-the-light-bilingual.gif" width="780" alt="yui.hhh — 光を追いかけて"></a>
 </div>
 
 **[yui.hhh](https://github.com/okkyuii/yui-hhh/blob/main/README.ja.md)** — コスプレ、ライブ写真、クライアント専用の納品 Studio をまとめた写真ポートフォリオ。光への愛、細部へのこだわり、そして少しの遊び心を込めて制作しています。
@@ -48,7 +48,7 @@
 HTML、CSS、JavaScript、React で制作しています。
 
 <div align="center">
-<img src="branding/footer-paw-rounded.gif" width="780" alt="深紅と金色の獅子の足跡がファインダーに向かって進む">
+<img src="branding/little-lion-energy-bilingual.gif" width="780" alt="深紅と金色の獅子の足跡がファインダーに向かって進む">
 
 <sub>光を見つけて。その瞬間に飛びついて。つくり続けよう。</sub>
 

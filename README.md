@@ -2,7 +2,7 @@
 
 **English** · [日本語](README.ja.md)
 
-<img src="branding/always-chasing-light-aligned-rounded.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
+<img src="branding/profile-header-bilingual.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
@@ -25,7 +25,7 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 ## Featured project
 
 <div align="center">
-<a href="https://github.com/okkyuii/yui-hhh"><img src="branding/featured-rounded.gif" width="780" alt="yui.hhh — Chasing the light"></a>
+<a href="https://github.com/okkyuii/yui-hhh"><img src="branding/chasing-the-light-bilingual.gif" width="780" alt="yui.hhh — Chasing the light"></a>
 </div>
 
 **[yui.hhh](https://github.com/okkyuii/yui-hhh)** — my photography portfolio: cosplay, concerts, and a private Studio for client delivery. Built with a love for light, careful details and a little playful motion.
@@ -48,7 +48,7 @@ Creative web experiences, photography tools, and useful little apps that make ev
 Built with HTML, CSS, JavaScript and React.
 
 <div align="center">
-<img src="branding/footer-paw-rounded.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
+<img src="branding/little-lion-energy-bilingual.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
 
 <sub>Find the light. Pounce on the moment. Keep creating.</sub>
 
