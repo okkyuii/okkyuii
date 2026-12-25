@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — photography, creative code, and a little lion energy">
+<img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — photography, cinematography, and a little lion energy">
 
-**Photographer & cinematographer · Wuthering Waves enthusiast · Certified light chaser 🐾**
+**Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://yui-portfolio.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
