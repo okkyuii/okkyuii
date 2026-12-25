@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) · **日本語**
+**日本語** · [English](README.en.md)
 
 <img src="branding/profile-header-bilingual.gif" width="780" alt="こんにちは、夢山田（ユイ）です。いつも光を追いかけて。">
 

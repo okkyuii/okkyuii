@@ -1,10 +1,10 @@
 <div align="center">
 
-**English** · [日本語](README.ja.md)
+**日本語** · [English](README.en.md)
 
-<img src="branding/profile-header-bilingual.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
+<img src="branding/profile-header-bilingual.gif" width="780" alt="こんにちは、夢山田（ユイ）です。いつも光を追いかけて。">
 
-**Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
+**フォトグラファー・映像制作者 · 『鳴潮』が好き · 素敵な光を追いかけて**
 
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://yui-portfolio.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
@@ -12,44 +12,44 @@
 
 </div>
 
-## A little about me
+## 自己紹介
 
-Hey, Rover! I'm Yui. I'm a photographer and cinematographer with a soft spot for cosplay, concerts, and the moment the light hits just right. I also love experimenting with web design and turning small everyday ideas into useful little projects.
+漂泊者のみなさん、こんにちは。夢山田（ユイ）です。コスプレやライブ、そして光がちょうどよく差し込む一瞬が好きなフォトグラファー・映像制作者です。ウェブデザインを試したり、日常のちょっとしたアイデアを便利なプロジェクトにしたりすることも楽しんでいます。
 
-When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities.
-
-<div align="center">
-<img src="branding/little-lion-paw-trail.gif" width="780" alt="Little crimson and gold lion paws bouncing in a row">
-</div>
-
-## Featured project
+カメラを手にしていないときは、多くの場合『鳴潮』を楽しんでいます。お気に入りのキャラクターは凌陽（Lingyang）。明るく遊び心のある姿は、いいチャンスを見つけたら飛びつくことを思い出させてくれます。
 
 <div align="center">
-<a href="https://github.com/okkyuii/yui-hhh"><img src="branding/chasing-the-light-bilingual.gif" width="780" alt="yui.hhh — Chasing the light"></a>
+<img src="branding/little-lion-paw-trail.gif" width="780" alt="深紅と金色の小さな獅子の足跡が弾むアニメーション">
 </div>
 
-**[yui.hhh](https://github.com/okkyuii/yui-hhh)** — my photography portfolio: cosplay, concerts, and a private Studio for client delivery. Built with a love for light, careful details and a little playful motion.
+## 注目のプロジェクト
 
-[Visit the live portfolio ↗](https://yui-portfolio.yui-hhh.workers.dev/)
+<div align="center">
+<a href="https://github.com/okkyuii/yui-hhh/blob/main/README.ja.md"><img src="branding/chasing-the-light-bilingual.gif" width="780" alt="yui.hhh — 光を追いかけて"></a>
+</div>
 
-## My little project collection
+**[yui.hhh](https://github.com/okkyuii/yui-hhh/blob/main/README.ja.md)** — コスプレ、ライブ写真、クライアント専用の納品 Studio をまとめた写真ポートフォリオ。光への愛、細部へのこだわり、そして少しの遊び心を込めて制作しています。
 
-| Project | What it does |
+[公開ポートフォリオを見る ↗](https://yui-portfolio.yui-hhh.workers.dev/)
+
+## 小さなプロジェクト集
+
+| プロジェクト | 内容 |
 | :--- | :--- |
-| [Comic Fiesta Booking](https://github.com/okkyuii/comic-fiesta-booking) | A photography booking web app. [Live site ↗](https://okkyuii.github.io/comic-fiesta-booking/) |
-| [UiTM SOW Hub](https://github.com/okkyuii/uitm-sow-hub) | Academic organization, coursework and deadlines. [Live site ↗](https://okkyuii.github.io/uitm-sow-hub/) |
-| [Dorm Cleaning Timetable](https://github.com/okkyuii/dorm-cleaning-timetable) | A web-based cleaning schedule and everyday organization tool. [Live site ↗](https://okkyuii.github.io/dorm-cleaning-timetable/) |
-| [CSC248 Learning Lab](https://github.com/okkyuii/csc248-learning-lab) | A personal learning project and study-guide experiment. |
+| [Comic Fiesta Booking](https://github.com/okkyuii/comic-fiesta-booking) | 撮影予約用ウェブアプリ。 [公開サイト ↗](https://okkyuii.github.io/comic-fiesta-booking/) |
+| [UiTM SOW Hub](https://github.com/okkyuii/uitm-sow-hub) | 学習計画、課題、提出期限を整理するツール。 [公開サイト ↗](https://okkyuii.github.io/uitm-sow-hub/) |
+| [Dorm Cleaning Timetable](https://github.com/okkyuii/dorm-cleaning-timetable) | 掃除当番や日常の予定を管理するウェブツール。 [公開サイト ↗](https://okkyuii.github.io/dorm-cleaning-timetable/) |
+| [CSC248 Learning Lab](https://github.com/okkyuii/csc248-learning-lab) | 個人の学習プロジェクトと学習ガイドの実験。 |
 
-## Things I enjoy building
+## つくることが好き
 
-Creative web experiences, photography tools, and useful little apps that make everyday life a bit easier. Beyond the screen, I enjoy photography, cinematography, and telling stories through the lens.
+クリエイティブなウェブ体験、写真のためのツール、日常を少し楽にする便利なアプリ。画面の外では、写真や映像を通じて物語を伝えることを楽しんでいます。
 
-Built with HTML, CSS, JavaScript and React.
+HTML、CSS、JavaScript、React で制作しています。
 
 <div align="center">
-<img src="branding/little-lion-energy-bilingual.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
+<img src="branding/little-lion-energy-bilingual.gif" width="780" alt="深紅と金色の獅子の足跡がファインダーに向かって進む">
 
-<sub>Find the light. Pounce on the moment. Keep creating.</sub>
+<sub>光を見つけて。その瞬間に飛びついて。つくり続けよう。</sub>
 
 </div>
