@@ -37,7 +37,7 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 
 ## Things I enjoy building
 
-Creative web experiences, photography tools, and useful little apps that make everyday life a bit easier.
+Creative web experiences, photography tools, and useful little apps that make everyday life a bit easier. Beyond the screen, I enjoy photography, cinematography, and telling stories through the lens.
 
 Built with HTML, CSS, JavaScript and React.
 
