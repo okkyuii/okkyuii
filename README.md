@@ -10,6 +10,8 @@
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
 ![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
 
+[Instagram](https://www.instagram.com/okkyuii/) · [X / Twitter](https://x.com/okkyuii)
+
 </div>
 
 ## A little about me
