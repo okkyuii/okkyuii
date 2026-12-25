@@ -17,7 +17,7 @@ Hey, Rover! I'm Yui. I'm a photographer and cinematographer with a soft spot for
 When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities. 🐾
 
 <div align="center">
-<img src="branding/little-lion-focus-wide-rounded.gif" width="780" alt="Little crimson and gold lion paws bounce toward a camera viewfinder">
+<img src="branding/little-lion-paw-trail.gif" width="780" alt="Little crimson and gold lion paws bouncing in a row">
 </div>
 
 ## Featured project
