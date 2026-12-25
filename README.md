@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — photography, cinematography, and a little lion energy">
+<img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
@@ -15,6 +15,10 @@
 Hey, Rover! I'm Yui. I'm a photographer and cinematographer with a soft spot for cosplay, concerts, and the moment the light hits just right. I also love experimenting with web design and turning small everyday ideas into useful little projects.
 
 When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities. 🐾
+
+<div align="center">
+<img src="branding/little-lion-focus.gif" width="620" alt="Little crimson and gold lion paws bounce toward a camera viewfinder">
+</div>
 
 ## Featured project
 
