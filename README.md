@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
+<img src="branding/always-chasing-the-light.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
