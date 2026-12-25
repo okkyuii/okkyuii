@@ -6,7 +6,7 @@
 
 **フォトグラファー・映像制作者 · 『鳴潮』が好き · 素敵な光を追いかけて**
 
-[![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://yui-portfolio.yui-hhh.workers.dev/)
+[![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
 ![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
 
@@ -30,7 +30,7 @@
 
 **[yui.hhh](https://github.com/okkyuii/yui-hhh/blob/main/README.ja.md)** — コスプレ、ライブ写真、クライアント専用の納品 Studio をまとめた写真ポートフォリオ。光への愛、細部へのこだわり、そして少しの遊び心を込めて制作しています。
 
-[公開ポートフォリオを見る ↗](https://yui-portfolio.yui-hhh.workers.dev/)
+[公開ポートフォリオを見る ↗](https://light.yui-hhh.workers.dev/)
 
 ## 小さなプロジェクト集
 

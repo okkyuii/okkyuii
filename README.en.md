@@ -6,7 +6,7 @@
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
-[![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://yui-portfolio.yui-hhh.workers.dev/)
+[![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
 ![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
 
@@ -30,7 +30,7 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 
 **[yui.hhh](https://github.com/okkyuii/yui-hhh/blob/main/README.en.md)** — my photography portfolio: cosplay, concerts, and a private Studio for client delivery. Built with a love for light, careful details and a little playful motion.
 
-[Visit the live portfolio ↗](https://yui-portfolio.yui-hhh.workers.dev/)
+[Visit the live portfolio ↗](https://light.yui-hhh.workers.dev/)
 
 ## My little project collection
 
