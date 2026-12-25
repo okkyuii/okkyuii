@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="branding/always-chasing-light-aligned.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
+<img src="branding/always-chasing-light-aligned-rounded.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
@@ -17,13 +17,13 @@ Hey, Rover! I'm Yui. I'm a photographer and cinematographer with a soft spot for
 When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities. 🐾
 
 <div align="center">
-<img src="branding/little-lion-focus-wide.gif" width="780" alt="Little crimson and gold lion paws bounce toward a camera viewfinder">
+<img src="branding/little-lion-focus-wide-rounded.gif" width="780" alt="Little crimson and gold lion paws bounce toward a camera viewfinder">
 </div>
 
 ## Featured project
 
 <div align="center">
-<a href="https://github.com/okkyuii/yui-hhh"><img src="https://raw.githubusercontent.com/okkyuii/yui-hhh/main/branding/chasing-the-light.gif" width="780" alt="yui.hhh — Chasing the light"></a>
+<a href="https://github.com/okkyuii/yui-hhh"><img src="branding/featured-rounded.gif" width="780" alt="yui.hhh — Chasing the light"></a>
 </div>
 
 **[yui.hhh](https://github.com/okkyuii/yui-hhh)** — my photography portfolio: cosplay, concerts, and a private Studio for client delivery. Built with a love for light, careful details and a little playful motion.
@@ -46,7 +46,7 @@ Creative web experiences, photography tools, and useful little apps that make ev
 Built with HTML, CSS, JavaScript and React.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/okkyuii/yui-hhh/main/branding/little-lion-energy.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
+<img src="branding/footer-paw-rounded.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
 
 <sub>Find the light. Pounce on the moment. Keep creating.</sub>
 
