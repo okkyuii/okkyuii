@@ -1,16 +1,47 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**okkyuii/okkyuii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — photography, creative code, and a little lion energy">
 
-Here are some ideas to get you started:
+**Photographer · Creative coder · Lingyang enthusiast**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://yui-portfolio.yui-hhh.workers.dev/)
+![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
+![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
+
+</div>
+
+## A little about me
+
+Hey, Rover! I'm Yui. I enjoy capturing cosplay and concert photography, experimenting with web design, and turning small everyday ideas into useful little projects.
+
+My favorite character is Lingyang from *Wuthering Waves*: a little warmth, a lot of energy, and a reminder that creativity should be fun. 🐾
+
+## Featured project
+
+<div align="center">
+<a href="https://github.com/okkyuii/yui-hhh"><img src="https://raw.githubusercontent.com/okkyuii/yui-hhh/main/branding/chasing-the-light.gif" width="780" alt="yui.hhh — Chasing the light"></a>
+</div>
+
+**[yui.hhh](https://github.com/okkyuii/yui-hhh)** — my photography portfolio: cosplay, concerts, and a private Studio for client delivery. Built with a love for light, careful details and a little playful motion.
+
+[Visit the live portfolio ↗](https://yui-portfolio.yui-hhh.workers.dev/)
+
+## My little project collection
+
+| Project | What it does |
+| :--- | :--- |
+| 📷 [Comic Fiesta Booking](https://github.com/okkyuii/comic-fiesta-booking) | A photography booking web app. [Live site ↗](https://okkyuii.github.io/comic-fiesta-booking/) |
+| 🗓️ [UiTM SOW Hub](https://github.com/okkyuii/uitm-sow-hub) | Academic organization, coursework and deadlines. [Live site ↗](https://okkyuii.github.io/uitm-sow-hub/) |
+| ✨ [Dorm Cleaning Timetable](https://github.com/okkyuii/dorm-cleaning-timetable) | A web-based cleaning schedule and everyday organization tool. [Live site ↗](https://okkyuii.github.io/dorm-cleaning-timetable/) |
+| 💻 [CSC248 Learning Lab](https://github.com/okkyuii/csc248-learning-lab) | A personal learning project and study-guide experiment. |
+
+## Things I enjoy building
+
+**HTML · CSS · JavaScript · React · Creative interfaces · Photography**
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/okkyuii/yui-hhh/main/branding/little-lion-energy.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
+
+<sub>Find the light. Pounce on the moment. Keep creating.</sub>
+
+</div>
