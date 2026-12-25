@@ -2,7 +2,7 @@
 
 <img src="branding/hello-yui.gif" width="780" alt="Hey, I'm Yui — photography, creative code, and a little lion energy">
 
-**Photographer · Creative coder · Lingyang enthusiast**
+**Photographer & cinematographer · Wuthering Waves enthusiast · Certified light chaser 🐾**
 
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://yui-portfolio.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
@@ -12,9 +12,9 @@
 
 ## A little about me
 
-Hey, Rover! I'm Yui. I enjoy capturing cosplay and concert photography, experimenting with web design, and turning small everyday ideas into useful little projects.
+Hey, Rover! I'm Yui. I'm a photographer and cinematographer with a soft spot for cosplay, concerts, and the moment the light hits just right. I also love experimenting with web design and turning small everyday ideas into useful little projects.
 
-My favorite character is Lingyang from *Wuthering Waves*: a little warmth, a lot of energy, and a reminder that creativity should be fun. 🐾
+When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities. 🐾
 
 ## Featured project
 
