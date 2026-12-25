@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [日本語](README.ja.md)
+
 <img src="branding/always-chasing-light-aligned-rounded.gif" width="780" alt="Hey, I'm Yui — Always chasing the light.">
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
@@ -14,7 +16,7 @@
 
 Hey, Rover! I'm Yui. I'm a photographer and cinematographer with a soft spot for cosplay, concerts, and the moment the light hits just right. I also love experimenting with web design and turning small everyday ideas into useful little projects.
 
-When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities. 🐾
+When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Waves*. Lingyang's my favorite: bright energy, a playful spirit, and a reminder to pounce on good opportunities.
 
 <div align="center">
 <img src="branding/little-lion-paw-trail.gif" width="780" alt="Little crimson and gold lion paws bouncing in a row">
