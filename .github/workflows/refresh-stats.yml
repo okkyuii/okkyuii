@@ -27,9 +27,33 @@ jobs:
           /tmp/yui-card-venv/bin/pip install --disable-pip-version-check Pillow==11.3.0
       - name: Refresh verified public data
         run: /tmp/yui-card-venv/bin/python scripts/render-github-stats.py branding
-      - name: Commit only changed card assets
+      - name: Refresh image URLs only when card bytes change
         run: |
-          git add branding/github-stats-bilingual-motion.gif branding/github-stats-japanese.png branding/github-stats-english.png branding/github-stats-data.json
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import re
+
+          base = "https://raw.githubusercontent.com/okkyuii/okkyuii/main/"
+          paths = (
+              "branding/github-stats-bilingual-motion.gif",
+              "branding/github-stats-japanese.png",
+              "branding/github-stats-english.png",
+          )
+          for readme in ("README.md", "README.ja.md", "README.en.md"):
+              path = Path(readme)
+              text = path.read_text(encoding="utf-8")
+              previous = text
+              for asset in paths:
+                  digest = hashlib.sha256(Path(asset).read_bytes()).hexdigest()[:16]
+                  pattern = r'((?:src|srcset)=")(?:' + re.escape(base) + r')?' + re.escape(asset) + r'(?:\?v=[0-9a-f]+)?"'
+                  text = re.sub(pattern, lambda match: match.group(1) + base + asset + "?v=" + digest + '"', text)
+              if text != previous:
+                  path.write_text(text, encoding="utf-8")
+          PY
+      - name: Commit only changed card assets and image references
+        run: |
+          git add branding/github-stats-bilingual-motion.gif branding/github-stats-japanese.png branding/github-stats-english.png branding/github-stats-data.json README.md README.ja.md README.en.md
           if git diff --cached --quiet; then
             echo "No new stats; existing cards retained."
             exit 0
