@@ -6,7 +6,7 @@
 
 **フォトグラファー・映像制作者 · 『鳴潮』が好き · 素敵な光を追いかけて**
 
-[ウェブサイト](https://light.yui-hhh.workers.dev/) · [Instagram](https://www.instagram.com/okkyuii/) · [X / Twitter](https://x.com/okkyuii)
+[ウェブサイト](https://light.yui-hhh.workers.dev/) · [X / Twitter](https://x.com/okkyuii)
 
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)

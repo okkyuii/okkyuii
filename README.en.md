@@ -6,7 +6,7 @@
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
-[Website](https://light.yui-hhh.workers.dev/) · [Instagram](https://www.instagram.com/okkyuii/) · [X / Twitter](https://x.com/okkyuii)
+[Website](https://light.yui-hhh.workers.dev/) · [X / Twitter](https://x.com/okkyuii)
 
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
