@@ -26,7 +26,7 @@
 <img src="branding/github-stats-bilingual-motion.gif" width="780" alt="Public GitHub activity and most-used languages, animated in Japanese and English.">
 </picture></a>
 
-<sub>Checked Mondays and Thursdays; refreshed only when stats change. Language shares are by code size.</sub>
+<sub>Checked on the 1st and 15th of every month; refreshed only when stats change. Language shares are by code size.</sub>
 
 [View live stats](https://card.shiina.xyz/card/okkyuii?theme=sand&bg_color=f6f1e9&title_color=1f2320&text_color=35312e&icon_color=b92b39&border_color=d8c7ac&animate=true&lang_count=6) · [GitHub Card by Saku Shiina](https://github.com/ShiinaSaku/Github-Card)
 </div>

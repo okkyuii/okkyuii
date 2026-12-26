@@ -1,7 +1,7 @@
 name: Refresh bilingual GitHub stats
 on:
   schedule:
-    - cron: '23 1 * * 1,4'
+    - cron: '23 1 1,15 * *'
   workflow_dispatch:
   push:
     branches: [main]

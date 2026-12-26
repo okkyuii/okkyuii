@@ -26,7 +26,7 @@
 <img src="branding/github-stats-bilingual-motion.gif" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
 </picture></a>
 
-<sub>月曜日と木曜日に確認し、統計が変わった場合のみ更新。言語の割合はコード量に基づきます。</sub>
+<sub>毎月1日と15日に確認し、統計が変わった場合のみ更新。言語の割合はコード量に基づきます。</sub>
 
 [最新の統計を見る](https://card.shiina.xyz/card/okkyuii?theme=sand&bg_color=f6f1e9&title_color=1f2320&text_color=35312e&icon_color=b92b39&border_color=d8c7ac&animate=true&lang_count=6) · [GitHub Card：椎名 朔](https://github.com/ShiinaSaku/Github-Card)
 </div>
