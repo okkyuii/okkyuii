@@ -22,8 +22,8 @@
 
 <div align="center">
 <a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-japanese.png">
-<img src="branding/github-stats-bilingual-motion.gif" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
+<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/okkyuii/okkyuii/main/branding/github-stats-japanese.png?v=cecc4e1eafa07ce9">
+<img src="https://raw.githubusercontent.com/okkyuii/okkyuii/main/branding/github-stats-bilingual-motion.gif?v=d01a6283032b1dd2" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
 </picture></a>
 
 <sub>毎月1日と15日に確認し、統計が変わった場合のみ更新。言語の割合はコード量に基づきます。</sub>
