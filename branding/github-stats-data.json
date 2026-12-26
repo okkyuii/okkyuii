@@ -1,0 +1,23 @@
+{
+  "year": 2026,
+  "stars": 1,
+  "commits_ytd": 183,
+  "repositories": 6,
+  "pull_requests": 3,
+  "issues": 0,
+  "languages": [
+    [
+      "JavaScript",
+      46.1
+    ],
+    [
+      "CSS",
+      29.9
+    ],
+    [
+      "HTML",
+      24.0
+    ]
+  ],
+  "source": "https://github.com/ShiinaSaku/Github-Card"
+}

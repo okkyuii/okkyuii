@@ -6,6 +6,8 @@
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
+[Website](https://light.yui-hhh.workers.dev/) · [Instagram](https://www.instagram.com/okkyuii/) · [X / Twitter](https://x.com/okkyuii)
+
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
 ![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
@@ -46,6 +48,19 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 Creative web experiences, photography tools, and useful little apps that make everyday life a bit easier. Beyond the screen, I enjoy photography, cinematography, and telling stories through the lens.
 
 Built with HTML, CSS, JavaScript and React.
+
+## GitHub activity
+
+<div align="center">
+<a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-english.png">
+<img src="branding/github-stats-bilingual.gif" width="780" alt="Public GitHub activity and most-used languages, animated in Japanese and English.">
+</picture></a>
+
+<sub>Checked Mondays and Thursdays; refreshed only when stats change. Language shares are by code size.</sub>
+
+[View live stats](https://card.shiina.xyz/card/okkyuii?theme=sand&bg_color=f6f1e9&title_color=1f2320&text_color=35312e&icon_color=b92b39&border_color=d8c7ac&animate=true&lang_count=6) · [GitHub Card by Saku Shiina](https://github.com/ShiinaSaku/Github-Card)
+</div>
 
 <div align="center">
 <img src="branding/little-lion-energy-bilingual.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
