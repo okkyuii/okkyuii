@@ -57,7 +57,7 @@
 | :--- | :--- |
 | [Comic Fiesta Booking](https://github.com/okkyuii/comic-fiesta-booking) | 撮影予約用ウェブアプリ。 [公開サイト ↗](https://okkyuii.github.io/comic-fiesta-booking/) |
 | [UiTM SOW Hub](https://github.com/okkyuii/uitm-sow-hub) | 学習計画、課題、提出期限を整理するツール。 [公開サイト ↗](https://okkyuii.github.io/uitm-sow-hub/) |
-| [RoomRoster](https://github.com/okkyuii/dorm-cleaning-timetable) | 掃除当番や日常の予定を管理するウェブツール。 [公開サイト ↗](https://roomroster-app.pages.dev/) |
+| [RoomRoster](https://github.com/okkyuii/roomroster) | 掃除当番や日常の予定を管理するウェブツール。 [公開サイト ↗](https://roomroster-app.pages.dev/) |
 | [CSC248 Learning Lab](https://github.com/okkyuii/csc248-learning-lab) | 個人の学習プロジェクトと学習ガイドの実験。 |
 
 ## つくることが好き
