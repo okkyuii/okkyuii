@@ -26,7 +26,7 @@ langs=langs[:6]
 print(stars,commits,repos,prs,issues,langs)
 metrics={'year':datetime.now(timezone.utc).year,'stars':stars,'commits_ytd':commits,'repositories':repos,'pull_requests':prs,'issues':issues,'languages':[[n,p] for n,p in langs],'source':'https://github.com/ShiinaSaku/Github-Card'}
 metrics_path=OUT/'github-stats-data.json'
-output_names=['github-stats-bilingual-synced.gif','github-stats-japanese.png','github-stats-english.png']
+output_names=['github-stats-bilingual-motion.gif','github-stats-japanese.png','github-stats-english.png']
 if source is None and metrics_path.exists() and json.loads(metrics_path.read_text())==metrics and all((OUT/n).is_file() for n in output_names):
     print('Public metrics unchanged. No generated files modified.')
     sys.exit(0)
@@ -102,7 +102,7 @@ d=ImageDraw.Draw(base)
 for i,((name,pc),col) in enumerate(zip(langs,colors)):
     x=37+(i%3)*235;y=283+(i//3)*21
     circle(d,x+4,y+7,4,col);text(d,(x+14,y),name,12,ink,True);text(d,(x+220,y),f'{pc:.1f}%',12,neutral,False,anchor='ra')
-for i in range(3):paw(d,681+i*23,333+(-1)**i*2,.52,gold)
+
 def language(ja):
     im=layer();d=ImageDraw.Draw(im)
     text(d,(37,27),'GITHUB の活動' if ja else 'GITHUB FIELD NOTES',12,'#9e8069',True)
@@ -117,24 +117,45 @@ def language(ja):
     text(d,(37,231),'よく使う言語' if ja else 'Most used languages',20,ink,True)
     text(d,(743,244),'コード量の割合' if ja else 'BY CODE SIZE',10,neutral,False,anchor='ra')
     ds=datetime.now(timezone.utc).strftime('%Y-%m-%d')
-    text(d,(37,323),('公開データ  ·  '+ds+'  ·  Saku Shiina / GitHub') if ja else ('PUBLIC DATA  ·  '+ds+'  ·  Saku Shiina / GitHub'),10,neutral)
+    text(d,(37,323),('公開データ  ·  '+ds+'  ·  椎名 朔 / GitHub') if ja else ('PUBLIC DATA  ·  '+ds+'  ·  Saku Shiina / GitHub'),10,neutral)
     return im
 en=language(False);ja=language(True)
-def compose(p):
-    im=base.copy();im.alpha_composite(Image.blend(ja,en,p));return im
+def compose(p,t=None):
+    im=base.copy()
+    # A quiet light sweep preserves the real proportions of the language bar.
+    if t is not None:
+        phase=(t%3.84)/3.84
+        cx=x0-75+(wid+150)*phase
+        sheen=layer()
+        sd=ImageDraw.Draw(sheen)
+        for px in range(max(x0*S,int((cx-75)*S)),min((x0+wid)*S,int((cx+75)*S))):
+            strength=round(72*max(0,1-abs(px/S-cx)/75)**2)
+            sd.line((px,y0*S,px,(y0+9)*S),fill=(255,247,226,strength))
+        from PIL import ImageChops
+        sheen.putalpha(ImageChops.multiply(sheen.getchannel('A'),bm))
+        im.alpha_composite(sheen)
+    pd=ImageDraw.Draw(im)
+    for i in range(3):
+        rise=0 if t is None else 3.5*max(0,math.sin(2*math.pi*((t/3.84)-i*.12)))**2
+        paw(pd,681+i*23,333+(-1)**i*2-rise,.52,gold)
+    im.alpha_composite(Image.blend(ja,en,p))
+    return im
 # Still preview large, Japanese on left and English on right in separate stacked panels.
 compose(0).save(OUT/'github-stats-japanese.png')
 compose(1).save(OUT/'github-stats-english.png')
 frames=[]; durations=[]
-for p,delay in [(1,3360),(.75,120),(.5,120),(.25,120),(0,3480),(.25,120),(.5,120),(.75,120),(1,120)]:
-    im=compose(p).resize((W,H),Image.Resampling.LANCZOS)
+for index in range(64):
+    # Identical 64 × 120 ms phase schedule to the original three bilingual cards.
+    p=1 if index<28 else {28:.75,29:.5,30:.25,60:.25,61:.5,62:.75,63:1}.get(index,0)
+    delay=120
+    im=compose(p,index*.12).resize((W,H),Image.Resampling.LANCZOS)
     # Reserve palette index 255 for real transparent corners.
     rgb=im.convert('RGB').quantize(colors=255,method=Image.Quantize.MEDIANCUT)
     alpha=im.getchannel('A')
     rgb.paste(255,mask=alpha.point(lambda a:255 if a<90 else 0))
     rgb.info['transparency']=255
     frames.append(rgb);durations.append(delay)
-frames[0].save(OUT/'github-stats-bilingual-synced.gif',save_all=True,append_images=frames[1:],duration=durations,loop=0,disposal=2,transparency=255,optimize=False)
+frames[0].save(OUT/'github-stats-bilingual-motion.gif',save_all=True,append_images=frames[1:],duration=durations,loop=0,disposal=1,transparency=255,optimize=False)
 print('Rendered',len(frames),'frames')
 
 metrics_path.write_text(json.dumps(metrics,ensure_ascii=False,indent=2)+'\n')
