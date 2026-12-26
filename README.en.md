@@ -57,7 +57,7 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 | :--- | :--- |
 | [Comic Fiesta Booking](https://github.com/okkyuii/comic-fiesta-booking) | A photography booking web app. [Live site ↗](https://okkyuii.github.io/comic-fiesta-booking/) |
 | [UiTM SOW Hub](https://github.com/okkyuii/uitm-sow-hub) | Academic organization, coursework and deadlines. [Live site ↗](https://okkyuii.github.io/uitm-sow-hub/) |
-| [Dorm Cleaning Timetable](https://github.com/okkyuii/dorm-cleaning-timetable) | A web-based cleaning schedule and everyday organization tool. [Live site ↗](https://okkyuii.github.io/dorm-cleaning-timetable/) |
+| [RoomRoster](https://github.com/okkyuii/dorm-cleaning-timetable) | A web-based cleaning schedule and everyday organization tool. [Live site ↗](https://roomroster-app.pages.dev/) |
 | [CSC248 Learning Lab](https://github.com/okkyuii/csc248-learning-lab) | A personal learning project and study-guide experiment. |
 
 ## Things I enjoy building
