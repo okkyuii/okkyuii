@@ -12,12 +12,16 @@
 
 </div>
 
+## Tech stack
+
+`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Cloudflare Workers`
+
 ## GitHub activity
 
 <div align="center">
 <a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-english.png">
-<img src="branding/github-stats-bilingual-synced.gif" width="780" alt="Public GitHub activity and most-used languages, animated in Japanese and English.">
+<img src="branding/github-stats-bilingual-motion.gif" width="780" alt="Public GitHub activity and most-used languages, animated in Japanese and English.">
 </picture></a>
 
 <sub>Checked Mondays and Thursdays; refreshed only when stats change. Language shares are by code size.</sub>
@@ -58,7 +62,6 @@ When I'm not behind the lens, there's a good chance I'm enjoying *Wuthering Wave
 
 Creative web experiences, photography tools, and useful little apps that make everyday life a bit easier. Beyond the screen, I enjoy photography, cinematography, and telling stories through the lens.
 
-Built with HTML, CSS, JavaScript and React.
 
 <div align="center">
 <img src="branding/little-lion-energy-bilingual.gif" width="780" alt="Little lion energy — crimson and gold paws chase a viewfinder">
