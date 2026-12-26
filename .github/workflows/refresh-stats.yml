@@ -29,7 +29,7 @@ jobs:
         run: /tmp/yui-card-venv/bin/python scripts/render-github-stats.py branding
       - name: Commit only changed card assets
         run: |
-          git add branding/github-stats-bilingual.gif branding/github-stats-japanese.png branding/github-stats-english.png branding/github-stats-data.json
+          git add branding/github-stats-bilingual-synced.gif branding/github-stats-japanese.png branding/github-stats-english.png branding/github-stats-data.json
           if git diff --cached --quiet; then
             echo "No new stats; existing cards retained."
             exit 0

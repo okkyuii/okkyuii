@@ -6,8 +6,6 @@
 
 **フォトグラファー・映像制作者 · 『鳴潮』が好き · 素敵な光を追いかけて**
 
-[ウェブサイト](https://light.yui-hhh.workers.dev/) · [X / Twitter](https://x.com/okkyuii)
-
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
 ![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
@@ -19,7 +17,7 @@
 <div align="center">
 <a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-japanese.png">
-<img src="branding/github-stats-bilingual.gif" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
+<img src="branding/github-stats-bilingual-synced.gif" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
 </picture></a>
 
 <sub>月曜日と木曜日に確認し、統計が変わった場合のみ更新。言語の割合はコード量に基づきます。</sub>

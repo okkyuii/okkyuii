@@ -26,7 +26,7 @@ langs=langs[:6]
 print(stars,commits,repos,prs,issues,langs)
 metrics={'year':datetime.now(timezone.utc).year,'stars':stars,'commits_ytd':commits,'repositories':repos,'pull_requests':prs,'issues':issues,'languages':[[n,p] for n,p in langs],'source':'https://github.com/ShiinaSaku/Github-Card'}
 metrics_path=OUT/'github-stats-data.json'
-output_names=['github-stats-bilingual.gif','github-stats-japanese.png','github-stats-english.png']
+output_names=['github-stats-bilingual-synced.gif','github-stats-japanese.png','github-stats-english.png']
 if source is None and metrics_path.exists() and json.loads(metrics_path.read_text())==metrics and all((OUT/n).is_file() for n in output_names):
     print('Public metrics unchanged. No generated files modified.')
     sys.exit(0)
@@ -126,7 +126,7 @@ def compose(p):
 compose(0).save(OUT/'github-stats-japanese.png')
 compose(1).save(OUT/'github-stats-english.png')
 frames=[]; durations=[]
-for p,delay in [(0,2300),(.15,80),(.4,80),(.65,80),(.85,80),(1,2300),(.85,80),(.65,80),(.4,80),(.15,80)]:
+for p,delay in [(1,3360),(.75,120),(.5,120),(.25,120),(0,3480),(.25,120),(.5,120),(.75,120),(1,120)]:
     im=compose(p).resize((W,H),Image.Resampling.LANCZOS)
     # Reserve palette index 255 for real transparent corners.
     rgb=im.convert('RGB').quantize(colors=255,method=Image.Quantize.MEDIANCUT)
@@ -134,7 +134,7 @@ for p,delay in [(0,2300),(.15,80),(.4,80),(.65,80),(.85,80),(1,2300),(.85,80),(.
     rgb.paste(255,mask=alpha.point(lambda a:255 if a<90 else 0))
     rgb.info['transparency']=255
     frames.append(rgb);durations.append(delay)
-frames[0].save(OUT/'github-stats-bilingual.gif',save_all=True,append_images=frames[1:],duration=durations,loop=0,disposal=2,transparency=255,optimize=False)
+frames[0].save(OUT/'github-stats-bilingual-synced.gif',save_all=True,append_images=frames[1:],duration=durations,loop=0,disposal=2,transparency=255,optimize=False)
 print('Rendered',len(frames),'frames')
 
 metrics_path.write_text(json.dumps(metrics,ensure_ascii=False,indent=2)+'\n')

@@ -6,8 +6,6 @@
 
 **Photographer & cinematographer · Wuthering Waves enthusiast · Pouncing on good light**
 
-[Website](https://light.yui-hhh.workers.dev/) · [X / Twitter](https://x.com/okkyuii)
-
 [![Photography](https://img.shields.io/badge/photography-yui.hhh-b92b39?style=flat-square)](https://light.yui-hhh.workers.dev/)
 ![Favorite character](https://img.shields.io/badge/favorite-Lingyang-b88c4d?style=flat-square)
 ![Creative energy](https://img.shields.io/badge/lion%20energy-always%20on-e8dfd0?style=flat-square)
@@ -19,7 +17,7 @@
 <div align="center">
 <a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-english.png">
-<img src="branding/github-stats-bilingual.gif" width="780" alt="Public GitHub activity and most-used languages, animated in Japanese and English.">
+<img src="branding/github-stats-bilingual-synced.gif" width="780" alt="Public GitHub activity and most-used languages, animated in Japanese and English.">
 </picture></a>
 
 <sub>Checked Mondays and Thursdays; refreshed only when stats change. Language shares are by code size.</sub>
