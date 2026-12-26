@@ -14,9 +14,9 @@
 
 ## Tech stack
 
-**Languages**　`HTML` · `CSS` · `JavaScript` · `TypeScript` · `C++` · `Java` · `PHP` · `Rust`
+**Web & hosting**　`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Cloudflare Workers`
 
-**Web & hosting**　`React` · `Cloudflare Workers`
+**Other languages**　`C++` · `Java` · `PHP` · `Rust`
 
 ## GitHub activity
 
