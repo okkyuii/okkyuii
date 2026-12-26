@@ -14,7 +14,9 @@
 
 ## 使用技術
 
-`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Cloudflare Workers`
+**言語**　`HTML` · `CSS` · `JavaScript` · `TypeScript` · `C++` · `Java` · `PHP` · `Rust`
+
+**Web・ホスティング**　`React` · `Cloudflare Workers`
 
 ## GitHub の活動
 
