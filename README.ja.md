@@ -14,6 +14,19 @@
 
 </div>
 
+## GitHub の活動
+
+<div align="center">
+<a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-japanese.png">
+<img src="branding/github-stats-bilingual.gif" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
+</picture></a>
+
+<sub>月曜日と木曜日に確認し、統計が変わった場合のみ更新。言語の割合はコード量に基づきます。</sub>
+
+[最新の統計を見る](https://card.shiina.xyz/card/okkyuii?theme=sand&bg_color=f6f1e9&title_color=1f2320&text_color=35312e&icon_color=b92b39&border_color=d8c7ac&animate=true&lang_count=6) · [GitHub Card by Saku Shiina](https://github.com/ShiinaSaku/Github-Card)
+</div>
+
 ## 自己紹介
 
 漂泊者のみなさん、こんにちは。夢山田（ユイ）です。コスプレやライブ、そして光がちょうどよく差し込む一瞬が好きなフォトグラファー・映像制作者です。ウェブデザインを試したり、日常のちょっとしたアイデアを便利なプロジェクトにしたりすることも楽しんでいます。
@@ -48,19 +61,6 @@
 クリエイティブなウェブ体験、写真のためのツール、日常を少し楽にする便利なアプリ。画面の外では、写真や映像を通じて物語を伝えることを楽しんでいます。
 
 HTML、CSS、JavaScript、React で制作しています。
-
-## GitHub の活動
-
-<div align="center">
-<a href="https://card.shiina.xyz/card/okkyuii?theme=sand&amp;bg_color=f6f1e9&amp;title_color=1f2320&amp;text_color=35312e&amp;icon_color=b92b39&amp;border_color=d8c7ac&amp;animate=true&amp;lang_count=6"><picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="branding/github-stats-japanese.png">
-<img src="branding/github-stats-bilingual.gif" width="780" alt="GitHub の公開活動とよく使う言語の統計。日本語と英語で表示。">
-</picture></a>
-
-<sub>月曜日と木曜日に確認し、統計が変わった場合のみ更新。言語の割合はコード量に基づきます。</sub>
-
-[最新の統計を見る](https://card.shiina.xyz/card/okkyuii?theme=sand&bg_color=f6f1e9&title_color=1f2320&text_color=35312e&icon_color=b92b39&border_color=d8c7ac&animate=true&lang_count=6) · [GitHub Card by Saku Shiina](https://github.com/ShiinaSaku/Github-Card)
-</div>
 
 <div align="center">
 <img src="branding/little-lion-energy-bilingual.gif" width="780" alt="深紅と金色の獅子の足跡がファインダーに向かって進む">
